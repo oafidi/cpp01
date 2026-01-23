@@ -2,6 +2,7 @@
 
 HumanB::HumanB(std::string name): name(name)
 {
+    this->weapon = NULL;
     std::cout << "HumanB: " << this->name << " created." << std::endl;
 }
 
@@ -12,6 +13,8 @@ HumanB::~HumanB()
 
 void HumanB::attack(void) const
 {
+    if (!weapon)
+        return;
     std::cout << this->name << " attacks with their " << this->weapon->getType() << std::endl;
 }
 

@@ -4,7 +4,7 @@ Name = stream
 SRCS = main.cpp
 OBJS = $(SRCS:.cpp=.o)
 
-all: $(Name)
+all: $(Name) 
 
 $(Name): $(OBJS)
 	$(Compiler) $(Flags) -o $(Name) $(OBJS)
